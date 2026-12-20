@@ -1,4 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="9" fill="#315c52"/>
-  <path d="M7 13l8 12 8-12M15 25v10M26 13h14L26 35h14" fill="none" stroke="#f4f1eb" stroke-width="3.4" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -5 54 54">
+  <title>YZ</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { --yz-blue: #81b3ff; --yz-yellow: #ffd24c; }
+    }
+  </style>
+  <defs>
+    <g id="monogram">
+      <path d="M0 0H12L24 18L30 9H23L17 0H48L18.67 44H6.67L18 27Z" fill="var(--yz-blue, #1749a7)"/>
+      <path d="M30 35H50V44H24Z" fill="var(--yz-yellow, #edb400)"/>
+    </g>
+  </defs>
+  <use href="#monogram"/>
 </svg>
