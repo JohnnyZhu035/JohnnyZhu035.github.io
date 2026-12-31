@@ -1,13 +1,27 @@
 {
   "counter": "SXol",
-  "updated": "2026-12-30T14:09:35+00:00",
+  "updated": "2026-12-31T06:28:07+00:00",
   "regions": [
+    {
+      "code": "BR",
+      "visits": 1,
+      "name": "Brazil",
+      "lon": -49.56,
+      "lat": -12.1
+    },
     {
       "code": "HK",
       "visits": 1,
       "name": "Hong Kong",
       "lon": 114.1,
       "lat": 22.45
+    },
+    {
+      "code": "US",
+      "visits": 1,
+      "name": "United States of America",
+      "lon": -97.48,
+      "lat": 39.54
     }
   ]
 }
